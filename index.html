@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pertemuan1</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      nav {
+        background-color: rgba(0, 204, 255, 0.116);
+        border-bottom: 1px solid #ccc;
+        padding: 10px 40px;
+      }
+      .set-navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .navbar-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .navbar-left img {
+        border: 2px solid black;
+        border-radius: 50px;
+        padding: 10px 10px;
+      }
+      .navbar-center ul {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        list-style-type: none;
+      }
+      .navbar-right {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+      .search {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        border: 2px solid black;
+        border-radius: 20px;
+        padding: 3px 15px;
+      }
+
+      .nav-to {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px;
+      }
+
+      .hero {
+        display: flex;
+        justify-content: space-around;
+        padding: 20px;
+      }
+
+      .hero-left {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .big-photo img {
+        border: 2px solid black;
+        padding: 100px 100px;
+      }
+      .three-photos img {
+        margin: 10px;
+        border: 2px solid black;
+        padding: 20px 20px;
+      }
+      .pesan button {
+        border: 2px solid black;
+        box-shadow: 2px 3px black;
+        padding: 5px 10px;
+        margin-top: 15px;
+      }
+
+      .hero-right {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .color {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+      }
+
+      .color img {
+        border: 2px solid black;
+        border-radius: 5px;
+        padding: 20px 20px;
+      }
+
+      .size {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .M {
+        display: flex;
+        flex-direction: column;
+        border: 2px solid black;
+        padding: 10px 15px;
+      }
+      .L {
+        display: flex;
+        flex-direction: column;
+        border: 2px solid black;
+        padding: 10px 15px;
+      }
+      .XL {
+        display: flex;
+        flex-direction: column;
+        border: 2px solid black;
+        padding: 10px 15px;
+      }
+      .XXL {
+        display: flex;
+        flex-direction: column;
+        border: 2px solid black;
+        padding: 10px 15px;
+      }
+
+      .description {
+        padding: 20px;
+      }
+
+      .description h3 {
+        color: gray;
+        margin-bottom: 20px;
+      }
+
+      .description p {
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="set-navbar">
+        <div class="navbar-left">
+          <img src="" alt="" />
+          <h3>nfstore.com</h3>
+        </div>
+        <div class="navbar-center">
+          <ul>
+            <li>
+              <a href="">fashion pria</a>
+            </li>
+            <li>|</li>
+            <li>
+              <a href="">fashion wanita</a>
+            </li>
+            <li>|</li>
+            <li>
+              <a href="">fashion muslim</a>
+            </li>
+          </ul>
+        </div>
+        <div class="navbar-right">
+          <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <p>search</p>
+          </div>
+          <a href="">cart(1)</a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-to">
+      <a href="">Home</a>
+      <p>></p>
+      <a href="">Fashion Pria</a>
+      <p>></p>
+      <p>Kaos Programmer</p>
+    </div>
+    <div class="hero">
+      <div class="hero-left">
+        <div class="big-photo">
+          <img src="" alt="" />
+        </div>
+        <div class="three-photos">
+          <img src="" alt="" />
+          <img src="" alt="" />
+          <img src="" alt="" />
+        </div>
+        <div class="pesan">
+          <button>Pesan</button>
+        </div>
+      </div>
+      <div class="hero-right">
+        <h2>Kaos Web Developer</h2>
+        <p>Rp. 85.000</p>
+        <p>***** 2 Ulasan</p>
+        <p>Pilih Varian:</p>
+        <p>Warna</p>
+        <div class="color">
+          <div class="text-black">
+            <img src="" alt="" />
+            <p>Hitam</p>
+          </div>
+          <div class="text-white">
+            <img src="" alt="" />
+            <p>Putih</p>
+          </div>
+          <div class="text-navy">
+            <img src="" alt="" />
+            <p>Navy</p>
+          </div>
+          <div class="text-army">
+            <img src="" alt="" />
+            <p>Army</p>
+          </div>
+        </div>
+
+        <p>Ukuran</p>
+        <div class="size">
+          <div class="M">
+            <img src="" alt="" />
+            <p>M</p>
+          </div>
+          <div class="L">
+            <img src="" alt="" />
+            <p>L</p>
+          </div>
+          <div class="XL">
+            <img src="" alt="" />
+            <p>XL</p>
+          </div>
+          <div class="XXL">
+            <img src="" alt="" />
+            <p>XXL</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="description">
+      <h3>Deskripsi Produk</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque, alias
+        expedita perferendis maxime numquam porro velit, nulla ex officia
+        assumenda est. Expedita sunt fuga ullam nostrum iste, voluptatem labore
+        voluptas. Labore veniam repellat quis molestiae quos itaque aperiam sint
+        molestias! Ea vitae officia iusto culpa hic magni placeat incidunt,
+        ipsam error, nesciunt laudantium explicabo sit ab necessitatibus minima
+        consectetur distinctio! Rerum ab repudiandae commodi at tempora quo
+        ipsa, quae rem cum quam nulla aspernatur iure blanditiis asperiores
+        harum cumque sint exercitationem expedita esse ratione nesciunt labore
+        ea voluptatem. Cupiditate, ipsam. Reiciendis labore ab harum excepturi
+        explicabo, architecto quidem animi blanditiis hic modi, corrupti
+        nesciunt fugiat quam repellat amet consectetur. Porro tempora obcaecati
+        aspernatur, architecto impedit dolore numquam omnis nulla quisquam?
+        Dolore laborum nobis nemo tenetur voluptatem quos sint eligendi,
+        adipisci quibusdam numquam ut necessitatibus praesentium ex, ipsum eius
+        temporibus? Impedit dignissimos autem voluptate magni eos voluptatem
+        iusto eligendi odio esse.
+      </p>
+    </div>
+    <script
+      src="https://kit.fontawesome.com/109893b5dc.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
